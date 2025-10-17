@@ -34,5 +34,8 @@ signing_key_path: "/app/matrix-synapse/localhost.signing.key"
 trusted_key_servers:
   - server_name: "matrix.org"
 
+# Enable registration
+enable_registration: true
+enable_registration_without_verification: true
 
 # vim:ft=yaml
